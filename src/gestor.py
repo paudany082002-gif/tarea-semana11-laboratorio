@@ -24,4 +24,6 @@ class GestorPrestamos:
         return round(equipo.tarifa_multa_diaria * dias_retraso, 2)
 
 
+# Grupo: Paula Vela y Gabriela Caiza
+
 
