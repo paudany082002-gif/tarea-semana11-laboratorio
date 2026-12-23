@@ -39,3 +39,4 @@ def test_posicion_prioridad(cola) -> None:
     assert cola.atender_siguiente() == "N-2"
     assert cola.pendientes() == 0
 
+# Nombres: Paula Vela y Gabirela Caiza

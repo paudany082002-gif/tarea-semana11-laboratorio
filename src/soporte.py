@@ -20,3 +20,5 @@ class ColaSoporte:
 
     def pendientes(self) -> int:
         return len(self.cola)
+
+# Nombres: Paula Vela y Gabirela Caiza
