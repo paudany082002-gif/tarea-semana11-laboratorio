@@ -22,3 +22,5 @@ def test_cobro_por_fraccion_de_hora(tarifador: TarifadorParqueadero) -> None:
 
 def test_descuento_estudiante(tarifador: TarifadorParqueadero) -> None:
     assert tarifador.calcular_monto(61, es_estudiante=True) == 3.2
+
+#Nombre: Paula Vela y Gabriela Caiza
